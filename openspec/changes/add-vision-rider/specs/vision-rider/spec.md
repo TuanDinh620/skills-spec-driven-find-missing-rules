@@ -1,4 +1,5 @@
 ## ADDED Requirements
+
 ### Requirement: Independent configuration approval
 A vision rider configuration MUST be reviewed and approved by a second configuration analyst, never by the analyst who built it.
 
