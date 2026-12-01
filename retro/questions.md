@@ -5,3 +5,14 @@ one question per numbered line, ending with a question mark. Write at least four
 Copilot for more.
 
 1. Who reviews the configuration, and who can approve it?
+
+Who has final authority to approve activating the rider for each group?
+What is the latest date by which each group must request the rider to be ready for its effective date?
+How should requests with future, changed, or retroactive effective dates be handled?
+Which members and dependents are in scope, and how should eligibility changes affect their coverage?
+Which other teams or processes—such as enrollment, billing, claims, or member support—must be ready before launch?
+What benefit grid is authoritative, and how will the team confirm the configured benefits match it?
+What evidence and sign-offs are required for UAT to count as complete?
+How will the team know the eligibility file is complete, accurate, and accepted by Fabrikam?
+What issues or failures should prevent a group’s rider from going live?
+If an issue is found after activation, who can suspend or reverse the rider, and how should affected members and claims be handled?
