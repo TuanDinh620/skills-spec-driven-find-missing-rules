@@ -1,5 +1,6 @@
 ## Why
-What went wrong with the 2025 epic, and what this change prevents next time.
+To prevent similiar failure this time
 
 ## What Changes
-One short bullet per rule this change adds.
+1. Validate each product that is renewed.
+2. Pay attention more to vision hardware products
